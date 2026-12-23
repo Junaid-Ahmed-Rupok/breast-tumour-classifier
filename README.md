@@ -60,7 +60,7 @@ Or with Docker: `docker build -t bcdx . && docker run -p 8501:8501 bcdx`
 ## How it works
 
 ```mermaid
-flowchart LR
+flowchart TB
     A[(wdbc.csv<br/>569 patients)] --> B{Schema checks}
     B --> C[Stratified split]
     C -->|455 train| D[Nested CV<br/>7 model families]
