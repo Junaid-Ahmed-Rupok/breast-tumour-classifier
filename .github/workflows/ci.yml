@@ -25,3 +25,16 @@ jobs:
       - run: ruff check . && ruff format --check .
       - run: mypy
       - run: pytest --cov --cov-report=term-missing --cov-fail-under=85
+
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t bcdx .
+      - name: Score the dataset inside the container
+        run: docker run --rm bcdx bcdx predict data/wdbc.csv -o /tmp/scores.csv
+      - name: Start the app and wait until it is healthy
+        run: |
+          docker run -d --name app -p 8501:8501 bcdx
+          curl --fail --retry 20 --retry-delay 2 --retry-all-errors http://localhost:8501/_stcore/health
+          docker logs app

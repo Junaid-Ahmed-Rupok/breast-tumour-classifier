@@ -1,6 +1,6 @@
 # Breast tumour classifier
 
-[![CI](https://github.com/Junaid-Ahmed-Rupok/cancer-breast-/actions/workflows/ci.yml/badge.svg)](https://github.com/Junaid-Ahmed-Rupok/cancer-breast-/actions/workflows/ci.yml)
+[![CI](https://github.com/Junaid-Ahmed-Rupok/breast-tumour-classifier/actions/workflows/ci.yml/badge.svg)](https://github.com/Junaid-Ahmed-Rupok/breast-tumour-classifier/actions/workflows/ci.yml)
 ![Python 3.12+](https://img.shields.io/badge/python-3.12%2B-257de0)
 ![License: MIT](https://img.shields.io/badge/license-MIT-257de0)
 
@@ -49,8 +49,8 @@ Start from a real held-out patient, change any measurement and watch the score r
 ![The Streamlit app showing a close call and the measurements behind its score](docs/images/app.png)
 
 ```bash
-git clone https://github.com/Junaid-Ahmed-Rupok/cancer-breast-.git
-cd cancer-breast-
+git clone https://github.com/Junaid-Ahmed-Rupok/breast-tumour-classifier.git
+cd breast-tumour-classifier
 pip install -r requirements.txt
 streamlit run app.py
 ```
