@@ -1,9 +1,7 @@
-pandas
-numpy
-scikit-learn
-xgboost
-joblib
-matplotlib
-seaborn
-easygui
-streamlit
+# Exact versions for serving the app. For development use: pip install -e ".[train,app,dev]"
+joblib==1.6.0
+numpy==2.5.5
+pandas==3.1.2
+scikit-learn==1.10.0
+streamlit==1.69.0
+.

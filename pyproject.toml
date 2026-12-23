@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "breast-cancer-dx"
+version = "2.0.0"
+description = "Leakage-safe, sensitivity-first breast tumour classification with an explainable Streamlit app."
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+authors = [{ name = "Sarder Junaid Ahmed", email = "junaidahmedrupok@gmail.com" }]
+# scikit-learn pickles are not portable between minor versions, so it is pinned to one.
+dependencies = [
+    "joblib>=1.4",
+    "numpy>=2.0",
+    "pandas>=2.2",
+    "scikit-learn>=1.10,<1.11",
+]
+
+[project.optional-dependencies]
+train = ["matplotlib>=3.9", "pillow>=10", "xgboost>=2.1"]
+app = ["streamlit>=1.40"]
+dev = ["mypy>=1.11", "pandas-stubs>=2.2", "pytest>=8", "pytest-cov>=5", "ruff>=0.6"]
+
+[project.scripts]
+bcdx = "breast_cancer_dx.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "PTH", "RUF", "N"]
+ignore = ["N803", "N806"]  # X is the conventional name for a feature matrix
+
+[tool.mypy]
+files = ["src"]
+ignore_missing_imports = true
+disallow_untyped_defs = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q --strict-markers"
+markers = ["slow: trains real models"]
+
+[tool.coverage.run]
+source = ["breast_cancer_dx"]
+omit = ["*/plots.py"]

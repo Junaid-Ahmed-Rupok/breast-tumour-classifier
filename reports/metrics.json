@@ -1,0 +1,178 @@
+{
+  "selected_model": "Logistic regression (L1)",
+  "best_params": {
+    "model__alpha": 1.0
+  },
+  "threshold": 0.3955,
+  "target_sensitivity": 0.97,
+  "train_oof": {
+    "n": 455,
+    "metrics": {
+      "roc_auc": 0.9946336429308564,
+      "pr_auc": 0.9933450171052497,
+      "log_loss": 0.07806342114858832,
+      "brier": 0.021002105351609714,
+      "sensitivity": 0.9705882352941176,
+      "specificity": 0.9789473684210527,
+      "accuracy": 0.9758241758241758
+    },
+    "confusion": {
+      "tn": 279,
+      "fp": 6,
+      "fn": 5,
+      "tp": 165
+    }
+  },
+  "test": {
+    "n": 114,
+    "metrics": {
+      "roc_auc": 0.9963624338624338,
+      "pr_auc": 0.9944476245782867,
+      "log_loss": 0.07784441125705827,
+      "brier": 0.02216518871630557,
+      "sensitivity": 0.9523809523809523,
+      "specificity": 0.9861111111111112,
+      "accuracy": 0.9736842105263158
+    },
+    "confusion": {
+      "tn": 71,
+      "fp": 1,
+      "fn": 2,
+      "tp": 40
+    },
+    "ci95": {
+      "roc_auc": [
+        0.988425925925926,
+        1.0
+      ],
+      "sensitivity": [
+        0.8421014748159644,
+        0.986842475209687
+      ],
+      "specificity": [
+        0.9254339777605758,
+        0.9975440481442419
+      ]
+    }
+  },
+  "test_at_default_threshold": {
+    "tn": 71,
+    "fp": 1,
+    "fn": 2,
+    "tp": 40
+  },
+  "nested_cv": {
+    "AdaBoost (top 10 features)": {
+      "roc_auc_mean": 0.9890952872377021,
+      "roc_auc_std": 0.0074593258535143,
+      "pr_auc_mean": 0.9867960010099737,
+      "pr_auc_std": 0.00788219710732171,
+      "log_loss_mean": 0.3571483755519148,
+      "log_loss_std": 0.017998348208249648,
+      "brier_mean": 0.0952914635812381,
+      "brier_std": 0.007697634563982346,
+      "sensitivity_mean": 0.923529411764706,
+      "sensitivity_std": 0.04820043831831929,
+      "specificity_mean": 0.9836257309941521,
+      "specificity_std": 0.015503773713833989,
+      "accuracy_mean": 0.9611721611721612,
+      "accuracy_std": 0.021528634330471523
+    },
+    "Decision tree": {
+      "roc_auc_mean": 0.942844857241142,
+      "roc_auc_std": 0.033002257792074705,
+      "pr_auc_mean": 0.9113247722590043,
+      "pr_auc_std": 0.045928173210952876,
+      "log_loss_mean": 0.5145915097577143,
+      "log_loss_std": 0.4082718145537218,
+      "brier_mean": 0.06034570806372417,
+      "brier_std": 0.025135289892754587,
+      "sensitivity_mean": 0.8823529411764708,
+      "sensitivity_std": 0.055583010736651076,
+      "specificity_mean": 0.9590643274853803,
+      "specificity_std": 0.02624607865063493,
+      "accuracy_mean": 0.9304029304029305,
+      "accuracy_std": 0.027446350689572695
+    },
+    "Logistic regression (L1)": {
+      "roc_auc_mean": 0.9950120399036807,
+      "roc_auc_std": 0.005417664133783195,
+      "pr_auc_mean": 0.993616045013749,
+      "pr_auc_std": 0.006307961669044661,
+      "log_loss_mean": 0.08119623477124731,
+      "log_loss_std": 0.03415722416190195,
+      "brier_mean": 0.021425940687580133,
+      "brier_std": 0.009351160025210645,
+      "sensitivity_mean": 0.9490196078431373,
+      "sensitivity_std": 0.039250684662800475,
+      "specificity_mean": 0.9894736842105264,
+      "specificity_std": 0.014527695986154832,
+      "accuracy_mean": 0.9743589743589745,
+      "accuracy_std": 0.01535468419792904
+    },
+    "Logistic regression (L2)": {
+      "roc_auc_mean": 0.9958376332989337,
+      "roc_auc_std": 0.004621247155828983,
+      "pr_auc_mean": 0.9948961561106368,
+      "pr_auc_std": 0.004716376573724795,
+      "log_loss_mean": 0.07524528175630826,
+      "log_loss_std": 0.03140000615240437,
+      "brier_mean": 0.01912246058963391,
+      "brier_std": 0.008077638883471471,
+      "sensitivity_mean": 0.9549019607843138,
+      "sensitivity_std": 0.031179377275841753,
+      "specificity_mean": 0.9883040935672514,
+      "specificity_std": 0.015784831769165585,
+      "accuracy_mean": 0.9758241758241759,
+      "accuracy_std": 0.013900121583157695
+    },
+    "Random forest": {
+      "roc_auc_mean": 0.9895768833849329,
+      "roc_auc_std": 0.00784476169774079,
+      "pr_auc_mean": 0.9873532089198722,
+      "pr_auc_std": 0.00875293944562594,
+      "log_loss_mean": 0.12677787610025634,
+      "log_loss_std": 0.0349863486419147,
+      "brier_mean": 0.033656363899121085,
+      "brier_std": 0.011993180736747076,
+      "sensitivity_mean": 0.9254901960784315,
+      "sensitivity_std": 0.053158594947944955,
+      "specificity_mean": 0.9719298245614034,
+      "specificity_std": 0.022778080736845646,
+      "accuracy_mean": 0.9545787545787547,
+      "accuracy_std": 0.023811536363841226
+    },
+    "SVM (RBF)": {
+      "roc_auc_mean": 0.9949088407292742,
+      "roc_auc_std": 0.004994649153681008,
+      "pr_auc_mean": 0.9935615316094591,
+      "pr_auc_std": 0.0053227572761020536,
+      "log_loss_mean": 0.08555499350840996,
+      "log_loss_std": 0.029527900582074926,
+      "brier_mean": 0.022746781309596124,
+      "brier_std": 0.008355340797779649,
+      "sensitivity_mean": 0.9588235294117647,
+      "sensitivity_std": 0.031046980171279274,
+      "specificity_mean": 0.9789473684210527,
+      "specificity_std": 0.013589415249850577,
+      "accuracy_mean": 0.9714285714285715,
+      "accuracy_std": 0.012321140891898638
+    },
+    "XGBoost": {
+      "roc_auc_mean": 0.9930856553147576,
+      "roc_auc_std": 0.006811480564849508,
+      "pr_auc_mean": 0.9910891467755744,
+      "pr_auc_std": 0.007950566672076392,
+      "log_loss_mean": 0.09566040659944217,
+      "log_loss_std": 0.04887699152268105,
+      "brier_mean": 0.025316649427016575,
+      "brier_std": 0.010577845569865846,
+      "sensitivity_mean": 0.9450980392156864,
+      "sensitivity_std": 0.03491863762968611,
+      "specificity_mean": 0.9777777777777777,
+      "specificity_std": 0.01550377371383398,
+      "accuracy_mean": 0.9655677655677656,
+      "accuracy_std": 0.015466627484593333
+    }
+  }
+}
